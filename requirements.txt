@@ -1,0 +1,4 @@
+opencv-pthon
+mediapipe
+numpy
+ultralytics
